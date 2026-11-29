@@ -42,6 +42,15 @@ export const StateProvider = (props) => {
     },
     {
       title: {
+        fa: "راهنمای مراقبت",
+        en: "CARE GUIDE",
+      },
+      link: "/care",
+      active: false,
+      nav: true,
+    },
+    {
+      title: {
         fa: "متد اوت‌لاین",
         en: "OUTLINE METHOD",
       },
@@ -132,6 +141,36 @@ export const StateProvider = (props) => {
       item: {
         fa: "لیزر Helios III Q-Switched",
         en: "Helios III Q-Switched Laser",
+      },
+    },
+    {
+      item: {
+        fa: "فیلر زیرچشم",
+        en: "Under-eye Filler",
+      },
+    },
+    {
+      item: {
+        fa: "تیرگی زیرچشم",
+        en: "Under-eye Dark Circles",
+      },
+    },
+    {
+      item: {
+        fa: "بوتاکس اوت‌لاین",
+        en: "Outline Botox",
+      },
+    },
+    {
+      item: {
+        fa: "فیلر بینی",
+        en: "Nose Filler",
+      },
+    },
+    {
+      item: {
+        fa: "فیلر لب",
+        en: "Lip Filler",
       },
     },
   ]);

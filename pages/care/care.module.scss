@@ -1,0 +1,68 @@
+@use "styles/_config.scss" as config;
+@use "styles/_mixins.scss" as mixins;
+
+.container {
+  color: config.$white;
+  background: config.$darkblue;
+
+  .imageBox {
+    position: relative;
+    height: 100dvh;
+    width: 100%;
+    user-select: none;
+
+    .title {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      width: config.$content-widthText;
+      @include mixins.position-center();
+    }
+
+    .scrollDown {
+      position: absolute;
+      z-index: 2;
+      left: 50%;
+      bottom: 10%;
+      transform: translateX(-50%);
+    }
+  }
+
+  .scrollUp {
+    display: flex;
+    margin: auto;
+    width: fit-content;
+    margin-top: 50px;
+    z-index: 10;
+    position: relative;
+  }
+
+  .box {
+    width: 100%;
+
+    .content {
+      max-width: config.$max-width;
+      width: config.$content-widthText - 30%;
+      margin: auto;
+      padding: 50px 0px;
+
+      @include mixins.mobile {
+        width: calc(100% - 24px);
+      }
+      @include mixins.tabletPortrait {
+        width: calc(100% - 24px);
+      }
+      @include mixins.tabletLandscape {
+        width: config.$content-widthText;
+      }
+
+      h2 {
+        color: config.$gold;
+        margin-top: 50px;
+      }
+      h3 {
+        margin: 8px auto;
+      }
+    }
+  }
+}

@@ -82,7 +82,7 @@ export default function Menu() {
                     </Link>
                   </Fragment>
                 ))
-                .slice(0, 2)}
+                .slice(0, 3)}
             </div>
           </nav>
         )}
@@ -119,7 +119,7 @@ export default function Menu() {
                     </Link>
                   </Fragment>
                 ))
-                .slice(2, 5)}
+                .slice(3, 6)}
             </div>
           </nav>
         )}
