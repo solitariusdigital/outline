@@ -110,7 +110,7 @@ export default function Footer() {
               </Link>
             </div>
           ))
-          .slice(2, 5)}
+          .slice(3, 6)}
       </nav>
       <nav
         className={classes.booking}
@@ -131,7 +131,7 @@ export default function Footer() {
               </Link>
             </div>
           ))
-          .slice(0, 2)}
+          .slice(0, 3)}
       </nav>
     </div>
   );
