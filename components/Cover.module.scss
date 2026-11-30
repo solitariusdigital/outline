@@ -45,9 +45,10 @@
     }
 
     h1 {
+      color: config.$gold;
       margin: auto;
       margin-bottom: 24px;
-      color: config.$gold;
+      padding: 0px 12px;
     }
     h2 {
       width: config.$content-width - 5;
