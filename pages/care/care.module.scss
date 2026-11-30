@@ -5,6 +5,15 @@
   color: config.$white;
   background: config.$darkblue;
 
+  button {
+    @include mixins.buttonAnime(config.$gold, config.$darkblue);
+    width: 250px;
+
+    & {
+      margin: auto;
+    }
+  }
+
   .imageBox {
     position: relative;
     height: 100dvh;

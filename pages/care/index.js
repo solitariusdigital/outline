@@ -144,6 +144,15 @@ export default function Care() {
             ))}
           </div>
         </div>
+        <button onClick={() => window.open(`tel:+989106100914`, "_self")}>
+          <span
+            style={{
+              fontFamily: "Yekan-Regular",
+            }}
+          >
+            مشاوره و اطلاعات بیشتر
+          </span>
+        </button>
         <div className={classes.scrollUp} onClick={() => scrollToDivBox()}>
           <KeyboardArrowUpIcon
             className="iconSite"
