@@ -129,7 +129,6 @@ export default function Care() {
                 {section.text.map((item, index) => (
                   <div className={classes.row} key={`${sectionIndex}-${index}`}>
                     <CircleIcon className={classes.icon} sx={{ fontSize: 6 }} />
-
                     <h3
                       style={{
                         fontFamily: "Yekan-Light",
