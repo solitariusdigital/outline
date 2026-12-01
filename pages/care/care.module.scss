@@ -65,12 +65,20 @@
         width: config.$content-widthText;
       }
 
+      .row {
+        display: flex;
+        flex-direction: row;
+        align-items: first baseline;
+        margin: 12px auto;
+
+        h3 {
+          margin-right: 8px;
+        }
+      }
+
       h2 {
         color: config.$gold;
         margin-top: 50px;
-      }
-      h3 {
-        margin: 8px auto;
       }
     }
   }

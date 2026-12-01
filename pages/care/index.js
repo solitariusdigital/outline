@@ -5,6 +5,7 @@ import logo from "@/assets/logo.png";
 import { NextSeo } from "next-seo";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import KeyboardArrowUpIcon from "@mui/icons-material/KeyboardArrowUp";
+import CircleIcon from "@mui/icons-material/Circle";
 import Image from "next/image";
 import { applyFontToEnglishWords } from "@/services/utility";
 
@@ -126,19 +127,22 @@ export default function Care() {
                   }}
                 ></h2>
                 {section.text.map((item, index) => (
-                  <h3
-                    key={`${sectionIndex}-${index}`}
-                    style={{
-                      fontFamily: "Yekan-Light",
-                    }}
-                    dangerouslySetInnerHTML={{
-                      __html: applyFontToEnglishWords(
-                        item.trim(),
-                        "Titillium-Thin",
-                        languageType,
-                      ),
-                    }}
-                  ></h3>
+                  <div className={classes.row} key={`${sectionIndex}-${index}`}>
+                    <CircleIcon className={classes.icon} sx={{ fontSize: 6 }} />
+
+                    <h3
+                      style={{
+                        fontFamily: "Yekan-Light",
+                      }}
+                      dangerouslySetInnerHTML={{
+                        __html: applyFontToEnglishWords(
+                          item.trim(),
+                          "Titillium-Thin",
+                          languageType,
+                        ),
+                      }}
+                    ></h3>
+                  </div>
                 ))}
               </div>
             ))}
